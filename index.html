@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="format-detection" content="telephone=no, email=no, address=no, date=no" />
   <meta name="theme-color" content="#153b83" />
   <meta name="description" content="Official contact links for Aynda Private Technical Institute." />
   <title>Aynda Private Technical Institute</title>
@@ -364,6 +365,44 @@
         50% { transform:translateX(-50%) translateY(-5px); }
       }
     }
+
+    /* Prevent iPhone/iPad Safari from turning phone numbers blue/underlined */
+    a[x-apple-data-detectors],
+    a[x-apple-data-detectors]:link,
+    a[x-apple-data-detectors]:visited,
+    a[x-apple-data-detectors]:hover,
+    a[x-apple-data-detectors]:active {
+      color: inherit !important;
+      text-decoration: none !important;
+      -webkit-text-fill-color: inherit !important;
+      font: inherit !important;
+      cursor: inherit !important;
+    }
+
+    .number,
+    .number a,
+    .country,
+    .country a {
+      text-decoration: none !important;
+      -webkit-text-fill-color: currentColor !important;
+    }
+
+    .number,
+    .number a {
+      color: #ffffff !important;
+    }
+
+    .country,
+    .country a {
+      color: #dce9ff !important;
+    }
+
+    /* Helps prevent unwanted mobile text recoloring */
+    .contact-card,
+    .contact-card * {
+      -webkit-tap-highlight-color: transparent;
+    }
+
   </style>
 </head>
 
